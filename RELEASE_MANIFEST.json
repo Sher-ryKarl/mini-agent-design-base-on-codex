@@ -1,0 +1,182 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "b863a36679ec1c24fd7a9ca7668e7a331c764c15f0379b97086b5fbbe27bda3f",
+      "size": 113
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size": 11357
+    },
+    {
+      "path": "README.md",
+      "sha256": "243eb195337eb06891fab9e704b874b4a1d187df257a046318abd411f04d6ff1",
+      "size": 2326
+    },
+    {
+      "path": "docs/migration/researchos-adapter.md",
+      "sha256": "45e8133b311c945088e21e9e8f5f37fbf2721df196532317db60f0bada75d103",
+      "size": 703
+    },
+    {
+      "path": "docs/release/github-publication-plan.md",
+      "sha256": "b50f278a4b19ef0c9ab5f466a1030115c0f0ee13e5defef5031f8d6c8b0120ed",
+      "size": 2457
+    },
+    {
+      "path": "docs/release/v0.1.0-rc.md",
+      "sha256": "b1f91b6591fb15165a7152b26329527a62259d944806f4fe8ecc85b2f8c65368",
+      "size": 1990
+    },
+    {
+      "path": "examples/public_smoke/fixed_prompt.txt",
+      "sha256": "f32c19c9286533d20bdc8ee2d4bdc7e0dbf460adde76ffcab5ef9a05f629d002",
+      "size": 49
+    },
+    {
+      "path": "mini_agent/README.md",
+      "sha256": "8d1620027434b7a967f25a1c22c115a0afe57bc6bdc83c84d6dc6af38b7d6679",
+      "size": 425
+    },
+    {
+      "path": "mini_agent/__init__.py",
+      "sha256": "3a900fdc9bae4a86c2c736cfdb9aed494b76a22c9c493b0fd4bfde685d53215d",
+      "size": 574
+    },
+    {
+      "path": "mini_agent/__main__.py",
+      "sha256": "9db74feb31653aa7028ab831a0843a1e259585d87b5119b918e5abe7f1309819",
+      "size": 116
+    },
+    {
+      "path": "mini_agent/adapters/__init__.py",
+      "sha256": "ae46ed2bd1c3bcbe722e82d7149a50bd97114e0170f4d06dc1abec94814c3741",
+      "size": 365
+    },
+    {
+      "path": "mini_agent/adapters/openai_compatible.py",
+      "sha256": "91fe6578a30c6e3ac6935ab95d96f78446a44bb8fb97c114e3b872173ddb2bd6",
+      "size": 2194
+    },
+    {
+      "path": "mini_agent/adapters/w1_api.py",
+      "sha256": "d80817acd522587cebbd9c9e6b3a3058519b7a01e69c86d3bbe35b2702840ada",
+      "size": 10724
+    },
+    {
+      "path": "mini_agent/adapters/w2_group.py",
+      "sha256": "88dccb4038b16c21616b626ffd007751e30ddc1d56bc7fc9d4d9c494d20b0e57",
+      "size": 5342
+    },
+    {
+      "path": "mini_agent/adapters/w3_cli.py",
+      "sha256": "062903f149d2b5139d7e111a19c90120c97b8820f531232c13f17b1e1f19715e",
+      "size": 9849
+    },
+    {
+      "path": "mini_agent/cli.py",
+      "sha256": "3b6dc7ddd0cc544fb2574b9cb06ca5ffdbd6417315a118f8f701dfe7260b5e07",
+      "size": 28697
+    },
+    {
+      "path": "mini_agent/contracts.py",
+      "sha256": "6aaf6665b54b2ae1eb07a99e03658462360bbc003e90fea803636079317f4abc",
+      "size": 8277
+    },
+    {
+      "path": "mini_agent/ledger.py",
+      "sha256": "8434328356991d4512a6a2da4d40c630ffd1e402fabfb9764076e480cd220a97",
+      "size": 11803
+    },
+    {
+      "path": "mini_agent/policy.py",
+      "sha256": "0c47cd15ed497faba3764f787e4667551156fc5b66a72f487702e0ecd11a1420",
+      "size": 3630
+    },
+    {
+      "path": "mini_agent/reconcile.py",
+      "sha256": "339ebccdd0e97245a4a31f5253653feecdcccadb2ae4a97d6f3b15361a7db015",
+      "size": 2166
+    },
+    {
+      "path": "mini_agent/resolver.py",
+      "sha256": "c6ceb914534219fbf0fbcba73b4ae0d8be89a70540e5d7c38823ef3e6f144ae4",
+      "size": 2581
+    },
+    {
+      "path": "mini_agent/state.py",
+      "sha256": "7e15d6e9d63a1aef82a6a0634ad56bb459a8558f7c3dd13d8a52564b42c0ac2b",
+      "size": 6197
+    },
+    {
+      "path": "mini_agent/store.py",
+      "sha256": "0d23d21acd749374b109d4c46239bc80e0c1d1d93da0a5eafb7e9a3a3b54688d",
+      "size": 3070
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "cfe93aa38ee21263ab1e4b708c94f206c05f5576a0dd2c66ab446488ee6bc8b8",
+      "size": 447
+    },
+    {
+      "path": "scripts/build_standalone_release.py",
+      "sha256": "67167dd0fbcae638f722fcddea1ee21493278248c5c874eba509fc5bd64b4f3e",
+      "size": 5955
+    },
+    {
+      "path": "tests/test_cli.py",
+      "sha256": "3cbdaa533296e68b7bdf9254f881e9cb94595d68d3b45f8b6386079e54c313cc",
+      "size": 19564
+    },
+    {
+      "path": "tests/test_public_runtime_smoke.py",
+      "sha256": "c7b2275aa99246826366ae9ff9ebd6d605c349561fe8dfe9a0a820caaa322f22",
+      "size": 2143
+    },
+    {
+      "path": "tests/test_release_export.py",
+      "sha256": "cec68ddbc1ad00148a2cf8598ba2b95b9689c9d41014ff8d717e45d1d83ac436",
+      "size": 5969
+    },
+    {
+      "path": "tests/test_w3_external_submission.py",
+      "sha256": "aef49ecc7c0edbb5f8833e67b60fddbbc253f96f19f118c37df1608c46654fcc",
+      "size": 2224
+    }
+  ],
+  "schema_version": "mini-agent-release-manifest-v1",
+  "source_to_release_mapping": {
+    ".gitignore.public": ".gitignore",
+    "LICENSE": "LICENSE",
+    "README.public.md": "README.md",
+    "docs/migration/researchos-adapter.md": "docs/migration/researchos-adapter.md",
+    "docs/release/github-publication-plan.md": "docs/release/github-publication-plan.md",
+    "docs/release/v0.1.0-rc.md": "docs/release/v0.1.0-rc.md",
+    "examples/public_smoke/fixed_prompt.txt": "examples/public_smoke/fixed_prompt.txt",
+    "mini_agent/README.md": "mini_agent/README.md",
+    "mini_agent/__init__.py": "mini_agent/__init__.py",
+    "mini_agent/__main__.py": "mini_agent/__main__.py",
+    "mini_agent/adapters/__init__.py": "mini_agent/adapters/__init__.py",
+    "mini_agent/adapters/openai_compatible.py": "mini_agent/adapters/openai_compatible.py",
+    "mini_agent/adapters/w1_api.py": "mini_agent/adapters/w1_api.py",
+    "mini_agent/adapters/w2_group.py": "mini_agent/adapters/w2_group.py",
+    "mini_agent/adapters/w3_cli.py": "mini_agent/adapters/w3_cli.py",
+    "mini_agent/cli.py": "mini_agent/cli.py",
+    "mini_agent/contracts.py": "mini_agent/contracts.py",
+    "mini_agent/ledger.py": "mini_agent/ledger.py",
+    "mini_agent/policy.py": "mini_agent/policy.py",
+    "mini_agent/reconcile.py": "mini_agent/reconcile.py",
+    "mini_agent/resolver.py": "mini_agent/resolver.py",
+    "mini_agent/state.py": "mini_agent/state.py",
+    "mini_agent/store.py": "mini_agent/store.py",
+    "pyproject.toml": "pyproject.toml",
+    "scripts/build_standalone_release.py": "scripts/build_standalone_release.py",
+    "tests/test_cli.py": "tests/test_cli.py",
+    "tests/test_public_runtime_smoke.py": "tests/test_public_runtime_smoke.py",
+    "tests/test_release_export.py": "tests/test_release_export.py",
+    "tests/test_w3_external_submission.py": "tests/test_w3_external_submission.py"
+  },
+  "version": "0.1.0rc1"
+}
